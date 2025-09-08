@@ -1,0 +1,27 @@
+doctype html
+html
+  head
+    title= title
+    link(rel="stylesheet", href="/css/style.css")
+  body
+  .container
+    h1 HubSpot Custom Object Records
+    a(href="/update-cobj") Add to this table
+
+    if records.length
+      table(border="1")
+        thead
+          tr
+            th ID
+            th Name
+            th Color
+            th Gender
+        tbody
+          each record in records
+            tr
+              td= record.id
+              td= record.properties.name
+              td= record.properties.color
+              td= record.properties.gender
+    else
+      p No records found.

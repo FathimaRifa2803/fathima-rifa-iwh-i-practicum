@@ -1,0 +1,24 @@
+//- ** This is a sample of a pug template and how it uses the data passed to it from index.js.
+
+//- doctype html
+html
+  head
+    title= title
+    link(rel="stylesheet", href="/css/style.css")
+  body
+  .container
+    h1= title
+    form(action="/update-cobj" method="POST")
+      div
+        label(for="name") Name:
+        input(type="text" name="name" required)
+      div
+        label(for="color") Color:
+        input(type="text" name="color" required)
+      div
+        label(for="gender") Gender:
+        input(type="text" name="gender" required)
+      div
+        button(type="submit") Create Record
+    br
+    a(href="/") Return to the homepage
